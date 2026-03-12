@@ -1,0 +1,18 @@
+scene_id : 0
+scene_name : "prologue"
+commands:
+    - type: "BG"
+      image: "assets/images/background/bg_1.png" 
+    - type: "BGM"
+      audio: "assets/audio/bgm/bgm_1.mp3" 
+    - type: "TEXT"
+      text: "“Pengetahuan….apakah itu anugerah atau kutukan?”"
+    - type: "TEXT"
+      text: "Pertanyaan itu setiap malam datang tak diundang. Ia mendobrak masuk ke dalam kepalaku, bising seperti suara tukang di minggu pagi yang mengusik ketenanganku."
+    - type: "CLEAR"
+    - type: "TEXT"
+      text: "Awalnya aku mengira pengetahuan itu lentera."
+    - type: "TEXT"
+      text: "Bayangkan tersesat di hutan gelap dimana cahaya bulan tak bisa menembus daun yang lebat, tanah tertutup akar-akar tebal melilit seperti ular."
+    - type: "TEXT"
+      text: "Saat orang lain meraba raba dalam ketakutan tanpa tahu arah, aku menggenggam cahaya."
